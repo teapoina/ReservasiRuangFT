@@ -88,12 +88,64 @@ INSERT INTO users (username, password_hash, full_name, role) VALUES
 ('andi',       SHA2('user123',  256), 'Andi Pratama (UKM Robotik)',  'USER');
 
 INSERT INTO rooms (code, name, building, capacity) VALUES
-('FT-A101', 'Ruang Kelas A101',        'Gedung A Lt.1', 40),
-('FT-A102', 'Ruang Kelas A102',        'Gedung A Lt.1', 40),
-('FT-B201', 'Lab Komputer Dasar',      'Gedung B Lt.2', 35),
-('FT-B202', 'Lab Jaringan Komputer',   'Gedung B Lt.2', 30),
-('FT-AULA', 'Aula Fakultas Teknik',    'Gedung C Lt.3', 200),
-('FT-SEM1', 'Ruang Seminar 1',         'Gedung C Lt.2', 60);
+-- Ruang Kelas (Sesuai Tangkapan Layar Prasarana FT Unram)
+('FT-A3-01',  'Ruang Kelas A3-01',           'Gedung A Lt.3', 40),
+('FT-A3-02',  'Ruang Kelas A3-02',           'Gedung A Lt.3', 40),
+
+('FT-B107',   'Ruang Kelas 107',             'Gedung B Lt.1', 45),
+('FT-B2-01',  'Ruang Kelas B2-01',           'Gedung B Lt.2', 45),
+('FT-B2-02',  'Ruang Kelas B2-02',           'Gedung B Lt.2', 45),
+('FT-B2-03',  'Ruang Kelas B2-03',           'Gedung B Lt.2', 45),
+('FT-B2-04',  'Ruang Kelas B2-04',           'Gedung B Lt.2', 45),
+('FT-B2-05',  'Ruang Kelas B2-05',           'Gedung B Lt.2', 45),
+('FT-B3-01',  'Ruang Kelas B3-01',           'Gedung B Lt.3', 45),
+('FT-B3-02',  'Ruang Kelas B3-02',           'Gedung B Lt.3', 45),
+('FT-B3-03',  'Ruang Kelas B3-03',           'Gedung B Lt.3', 45),
+('FT-B3-04',  'Ruang Kelas B3-04',           'Gedung B Lt.3', 45),
+('FT-B3-05',  'Ruang Kelas B3-05',           'Gedung B Lt.3', 45),
+('FT-B3-06',  'Ruang Kelas B3-06',           'Gedung B Lt.3', 45),
+
+('FT-C101',   'Ruang Kelas 101',             'Gedung C Lt.1', 50),
+('FT-C1-01',  'Ruang Kelas C1-01',           'Gedung C Lt.2', 45),
+('FT-C2-01',  'Ruang Kelas C2-01',           'Gedung C Lt.2', 45),
+('FT-C2-02',  'Ruang Kelas C2-02',           'Gedung C Lt.2', 45),
+('FT-C2-03',  'Ruang Kelas C2-03',           'Gedung C Lt.2', 45),
+('FT-C2-04',  'Ruang Kelas C2-04',           'Gedung C Lt.2', 45),
+('FT-C2-05',  'Ruang Kelas C2-05',           'Gedung C Lt.2', 45),
+('FT-C2-06',  'Ruang Kelas C2-06',           'Gedung C Lt.2', 45),
+('FT-C2-07',  'Ruang Kelas C2-07',           'Gedung C Lt.2', 45),
+('FT-C2-08',  'Ruang Kelas C2-08',           'Gedung C Lt.2', 45),
+('FT-C2-09',  'Ruang Kelas C2-09',           'Gedung C Lt.2', 45),
+('FT-C2-10A', 'Ruang Kelas C2-10A',          'Gedung C Lt.2', 40),
+('FT-C2-10B', 'Ruang Kelas C2-10B',          'Gedung C Lt.2', 40),
+('FT-C2-11',  'Ruang Kelas C2-11',           'Gedung C Lt.2', 45),
+('FT-C2-12',  'Ruang Kelas C2-12',           'Gedung C Lt.2', 45),
+('FT-C2-13',  'Ruang Kelas C2-13',           'Gedung C Lt.2', 45),
+('FT-C2-14',  'Ruang Kelas C2-14',           'Gedung C Lt.2', 45),
+('FT-N01',    'Ruang Kelas N01',             'Gedung C Lt.2', 40),
+('FT-N02',    'Ruang Kelas N02',             'Gedung C Lt.2', 40),
+('FT-N03',    'Ruang Kelas N03',             'Gedung C Lt.2', 40),
+
+('FT-D1-01A', 'Ruang Kelas D1-01 (A)',       'Gedung D Lt.1', 40),
+('FT-D2-01',  'Ruang Kelas D2-01',           'Gedung D Lt.2', 40),
+('FT-D2-02',  'Ruang Kelas D2-02',           'Gedung D Lt.2', 40),
+('FT-D2-03B', 'Ruang Kelas D2-03 (B)',       'Gedung D Lt.2', 40),
+('FT-D3-01C', 'Ruang Kelas D3-01 (C)',       'Gedung D Lt.3', 40),
+('FT-D3-02D', 'Ruang Kelas D3-02 (D)',       'Gedung D Lt.3', 40),
+('FT-D3-03',  'Ruang Kelas D3-03',           'Gedung D Lt.3', 40),
+('FT-D3-04',  'Ruang Kelas D3-04',           'Gedung D Lt.3', 40),
+
+('FT-E212',   'Ruang Kelas 212',             'Gedung E Lt.1', 40),
+
+-- Laboratorium, Aula & Ruang Non-Kelas Lainnya
+('FT-AULA',   'Aula Fakultas Teknik',        'Aula FT',       200),
+('FT-SEM1',   'Ruang Seminar 1',             'Gedung C Lt.2', 60),
+('FT-SEM2',   'Ruang Seminar 2',             'Gedung C Lt.2', 60),
+('FT-D-KMD',  'Lab Komputer Dasar (Komdas)', 'Gedung D Lt.2', 40),
+('FT-D-JRK',  'Lab Jaringan Komputer (Jarkom)','Gedung D Lt.2', 35),
+('FT-D-SIE',  'Lab Sistem Informasi Enterprise (SIE)', 'Gedung D Lt.2', 35),
+('FT-D-SCA',  'Lab Sistem Cerdas dan Aplikasinya (SCA)', 'Gedung D Lt.2', 30),
+('FT-D-KDST', 'Lab Komunikasi Data & Sistem Tertanam',   'Gedung D Lt.2', 30);
 
 -- Jadwal kuliah rutin (rentang berlaku dibuat lebar agar demo selalu jalan)
 INSERT INTO recurring_schedules (room_id, day_of_week, start_time, end_time, course_name, lecturer, valid_from, valid_until) VALUES
